@@ -1,4 +1,4 @@
-# BaseVideoView的使用
+以下为使用步骤示例
 * 初始化BaseVideoView
 
 BaseVideoView可以写到布局中

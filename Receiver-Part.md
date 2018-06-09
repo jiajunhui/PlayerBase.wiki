@@ -159,6 +159,59 @@ void clearReceivers();
 ```
 
 # GroupValue
+组共享数据池，组内的所有Receiver共享。通过GroupValue您可以写入数据也可以获取数据，您还可以设置监听器去监听某些值的更新。
+
+代码示例：
+```java
+public class CustomCover extends BaseCover{
+    //...
+    @Override
+    public void onReceiverBind() {
+        super.onReceiverBind();
+        getGroupValue().registerOnGroupValueUpdateListener(mOnGroupValueUpdateListener);
+    }
+    //...
+    private IReceiverGroup.OnGroupValueUpdateListener mOnGroupValueUpdateListener =
+            new IReceiverGroup.OnGroupValueUpdateListener() {
+        @Override
+        public String[] filterKeys() {
+            return new String[]{ DataInter.Key.KEY_COMPLETE_SHOW };
+        }
+        @Override
+        public void onValueUpdate(String key, Object value) {
+            //...
+        }
+    };
+    //...
+    @Override
+    public void onReceiverUnBind() {
+        super.onReceiverUnBind();
+        getGroupValue().unregisterOnGroupValueUpdateListener(mOnGroupValueUpdateListener);
+    }
+}
+```
+## 写入数据与获取数据的方法
+```java
+public void putBoolean(String key, boolean value);
+public void putInt(String key, int value);
+public void putString(String key, String value);
+public void putFloat(String key, float value);
+public void putLong(String key, long value);
+public void putDouble(String key, double value);
+public void putObject(String key, Object value);
+
+public boolean getBoolean(String key);
+public boolean getBoolean(String key, boolean defaultValue);
+public int getInt(String key);
+public int getInt(String key, int defaultValue);
+public String getString(String key);
+public float getFloat(String key);
+public float getFloat(String key, float defaultValue);
+public long getLong(String key);
+public long getLong(String key, long defaultValue);
+public double getDouble(String key);
+public double getDouble(String key, double defaultValue);
+```
 
 # StateGetter
 

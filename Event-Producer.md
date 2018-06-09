@@ -37,3 +37,10 @@ public class NetworkEventProducer extends BaseEventProducer {
     }
 }
 ```
+**建议：**
+
+如果生产的事件属于**标量或者标志**请尽量使用key-value形式发送数据。
+
+如果生产的事件属于**频繁型的事件**，请使用sendEvent(int eventCode, Bundle bundle, IReceiverGroup.OnReceiverFilter receiverFilter)方法发送，您可以过滤仅需要接收事件的视图以优化性能。
+
+

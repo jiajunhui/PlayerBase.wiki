@@ -1,4 +1,4 @@
-以下为使用步骤示例
+## 使用步骤示例
 * 初始化BaseVideoView
 
 BaseVideoView可以写到布局中
@@ -84,7 +84,12 @@ videoView.resume();
 ```java
 videoView.stopPlayback();
 ```
+## 方法释义
+```java
+//获取到SuperContainer对象，对SuperContainer进行一些设置，关于SuperContainer见wiki中对其专门的讲解。
+SuperContainer getSuperContainer();
 
+```
 
 
 

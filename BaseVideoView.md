@@ -2,7 +2,7 @@
 * 初始化BaseVideoView
 
 BaseVideoView可以写到布局中
-```java
+```xml
 <com.kk.taurus.playerbase.widget.BaseVideoView
         android:id="@+id/videoView"
         android:layout_width="match_parent"

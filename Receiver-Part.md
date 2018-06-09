@@ -216,6 +216,8 @@ public double getDouble(String key, double defaultValue);
 # StateGetter
 通过StateGetter可以获取到PlayerStateGetter。
 PlayerStateGetter可以获取到播放状态
+
+在Receiver的子类中均可以调用到方法**getPlayerStateGetter()**;
 ```java
 PlayerStateGetter playerStateGetter = getPlayerStateGetter();
 if(playerStateGetter!=null){

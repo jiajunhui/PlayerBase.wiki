@@ -122,7 +122,44 @@ int getCoverLevel();
 ```
 
 # ReceiverGroup
+Receiver组管理器，有两个构造方法：
+```java
+//如果您需要指定一个GroupValue时使用第二个构造方法，如果不指定或者为空，框架会默认初始化一个GroupValue。
+public ReceiverGroup();
+public ReceiverGroup(GroupValue groupValue);
+```
+## 方法释义
+```java
+------------------------------------------------------------
+
+//添加一个Receiver，你需要指定一个唯一的key值对应于Receiver。
+void addReceiver(String key, IReceiver receiver);
+
+------------------------------------------------------------
+
+//依据您传入的key值，移除对应的Receiver
+void removeReceiver(String key);
+
+------------------------------------------------------------
+
+//获取组的共享数据池
+GroupValue getGroupValue();
+
+------------------------------------------------------------
+
+//获取key对应的Receiver对象
+<T extends IReceiver> T getReceiver(String key);
+
+------------------------------------------------------------
+
+//清除所有Receiver
+void clearReceivers();
+
+------------------------------------------------------------
+```
 
 # GroupValue
 
 # StateGetter
+
+

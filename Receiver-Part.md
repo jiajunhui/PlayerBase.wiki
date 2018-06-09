@@ -214,5 +214,25 @@ public double getDouble(String key, double defaultValue);
 ```
 
 # StateGetter
+通过StateGetter可以获取到PlayerStateGetter。
+PlayerStateGetter可以获取到播放状态
+```java
+PlayerStateGetter playerStateGetter = getPlayerStateGetter();
+if(playerStateGetter!=null){
+    //解码器是否处于缓冲状态
+    boolean isBuffering = playerStateGetter.isBuffering();
 
+    //获取解码器状态，有以下取值
+    //int STATE_END = -2;
+    //int STATE_ERROR = -1;
+    //int STATE_IDLE = 0;
+    //int STATE_INITIALIZED = 1;
+    //int STATE_PREPARED = 2;
+    //int STATE_STARTED = 3;
+    //int STATE_PAUSED = 4;
+    //int STATE_STOPPED = 5;
+    //int STATE_PLAYBACK_COMPLETE = 6;
+    int state = playerStateGetter.getState();
+}
+```
 

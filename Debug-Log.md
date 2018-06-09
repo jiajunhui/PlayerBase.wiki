@@ -13,4 +13,18 @@ public class DebugLog {
     //...
 
 }
+
+public final class AVPlayer implements IPlayer{
+
+    private final String TAG = "AVPlayer";
+
+    //...
+}
+
+public class BaseVideoView extends FrameLayout implements IVideoView, IStyleSetter {
+
+    final String TAG = "BaseVideoView";
+
+    //...
+}
 ```

@@ -62,6 +62,64 @@ void onReceiverEvent(int eventCode, Bundle bundle);
 ```
 
 # BaseCover
+视图基类，继承自BaseReceiver，上文中BaseReceiver具备的方法均对BaseCover有效。
+
+## 方法释义
+```java
+------------------------------------------------------------
+
+//请求暂停
+void requestPause(Bundle bundle);
+//请求恢复播放
+void requestResume(Bundle bundle);
+//请求seek
+void requestSeek(Bundle bundle);
+//请求停止
+void requestStop(Bundle bundle);
+//请求重置
+void requestReset(Bundle bundle);
+//请求重试
+void requestRetry(Bundle bundle);
+//请求重播
+void requestReplay(Bundle bundle);
+
+------------------------------------------------------------
+
+//必须实现的方法。用于初始化视图布局。
+abstract View onCreateCoverView(Context context);
+
+------------------------------------------------------------
+
+//设置视图的显示或隐藏
+void setCoverVisibility(int visibility);
+
+------------------------------------------------------------
+
+//获取视图的根View，如果您使用ButterKnife时可调用此方法。
+View getView();
+
+------------------------------------------------------------
+
+//当视图依附到window时
+void onCoverAttachedToWindow();
+
+------------------------------------------------------------
+
+//当视图从window移除时
+void onCoverDetachedToWindow();
+
+------------------------------------------------------------
+
+//获取视图的层级优先级，默认为最低ICover.COVER_LEVEL_LOW。
+//视图的优先级决定了视图被放置的位置，优先级高的会盖在优先级低的上面。
+//可选值如下：
+//int COVER_LEVEL_LOW = 0;      低
+//int COVER_LEVEL_MEDIUM = 1;   中
+//int COVER_LEVEL_HIGH = 2;     高
+int getCoverLevel();
+
+------------------------------------------------------------
+```
 
 # ReceiverGroup
 

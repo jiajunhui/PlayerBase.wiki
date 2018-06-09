@@ -1,3 +1,45 @@
 欢迎使用PlayerBase，通过wiki你可以对整个库进行详细深入的了解
 
 持续更新中……
+
+#### 框架配置请参阅
+[Configuration](https://github.com/jiajunhui/PlayerBase/wiki/Configuration)
+
+
+#### 调试日志请参阅
+[Debug Log](https://github.com/jiajunhui/PlayerBase/wiki/Debug-Log)
+
+
+#### BaseVideoView的使用请参阅
+[BaseVideoView](https://github.com/jiajunhui/PlayerBase/wiki/BaseVideoView)
+
+
+#### Receiver和Cover请参阅
+[Receiver Part](https://github.com/jiajunhui/PlayerBase/wiki/Receiver-Part)
+
+
+#### AVPlayer的使用请参阅
+[AVPlayer](https://github.com/jiajunhui/PlayerBase/wiki/AVPlayer) 
+
+
+#### 无缝切播、事件处理器请参阅
+[Assist Part](https://github.com/jiajunhui/PlayerBase/wiki/Assist-Part)
+
+
+#### 手势事件请参阅
+[Gesture Event](https://github.com/jiajunhui/PlayerBase/wiki/Gesture-Event)
+
+
+#### 事件生产者（比如有电池电量显示或弹幕需求的）请参阅
+[Event Producer](https://github.com/jiajunhui/PlayerBase/wiki/Event-Producer)
+
+
+#### 渲染视图Render，TextureView和SurfaceView请参阅
+[Render](https://github.com/jiajunhui/PlayerBase/wiki/Render)
+
+
+#### 数据提供者
+[DataProvider](https://github.com/jiajunhui/PlayerBase/wiki/DataProvider)
+
+
+

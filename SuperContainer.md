@@ -3,34 +3,56 @@
 
 # 方法释义
 ```java
-//
+------------------------------------------------------------
+
+//设置是否开启手势，默认开启
 void setGestureEnable(boolean enable);
 
-//
+------------------------------------------------------------
+
+//设置是否开启滑动手势，默认开启
 void setGestureScrollEnable(boolean enable);
 
-//
+------------------------------------------------------------
+
+//设置渲染视图
 void setRenderView(View view);
 
-//
+------------------------------------------------------------
+
+//分发播放事件
 void dispatchPlayEvent(int eventCode, Bundle bundle);
 
-//
+------------------------------------------------------------
+
+//分发错误事件
 void dispatchErrorEvent(int eventCode, Bundle bundle);
 
-//
+------------------------------------------------------------
+
+//设置组件事件监听器
 void setOnReceiverEventListener(OnReceiverEventListener onReceiverEventListener);
 
-//
+------------------------------------------------------------
+
+//添加一个事件生产者
 void addEventProducer(BaseEventProducer eventProducer);
 
-//
+------------------------------------------------------------
+
+//移除指定的事件生产者
 boolean removeEventProducer(BaseEventProducer eventProducer);
 
-//
+------------------------------------------------------------
+
+//设置一个接收者组
 void setReceiverGroup(ReceiverGroup receiverGroup);
 
-//
+------------------------------------------------------------
+
+//销毁SuperContainer
 void destroy();
+
+------------------------------------------------------------
 ```
 

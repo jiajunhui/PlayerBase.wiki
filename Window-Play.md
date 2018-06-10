@@ -36,30 +36,47 @@ window的宽高，默认为**WindowManager.LayoutParams.WRAP_CONTENT**
 
 ### 方法释义
 ```java
+------------------------------------------------------------
+
 //设置window监听器，用于监听window的显示和隐藏
 void setOnWindowListener(OnWindowListener onWindowListener);
+
+------------------------------------------------------------
 
 //设置window是否可以拖拽，默认开启
 void setDragEnable(boolean dragEnable);
 
+------------------------------------------------------------
+
 //window是否显示了
 boolean isWindowShow();
+
+------------------------------------------------------------
 
 //更新window的位置
 void updateWindowViewLayout(int x, int y);
 
+------------------------------------------------------------
+
 //显示window，默认开启显示动画（您可以通过FloatWindowParams进行关闭）
 boolean show();
+
+------------------------------------------------------------
 
 //显示window，您可以传入指定的显示动画
 boolean show(Animator... items);
 
+------------------------------------------------------------
+
 //关闭window
 void close();
+
+------------------------------------------------------------
 
 //关闭window，您可以传入指定的关闭动画
 void close(Animator... items);
 
+------------------------------------------------------------
 ```
 
 # FloatWindow

@@ -18,6 +18,10 @@
 [Receiver Part](https://github.com/jiajunhui/PlayerBase/wiki/Receiver-Part)
 
 
+#### SuperContainer的设置请参阅
+[SuperContainer](https://github.com/jiajunhui/PlayerBase/wiki/SuperContainer)
+
+
 #### AVPlayer的使用请参阅
 [AVPlayer](https://github.com/jiajunhui/PlayerBase/wiki/AVPlayer) 
 
@@ -42,4 +46,6 @@
 [DataProvider](https://github.com/jiajunhui/PlayerBase/wiki/DataProvider)
 
 
+#### Window播放请参阅
+[Window Play](https://github.com/jiajunhui/PlayerBase/wiki/Window-Play)
 

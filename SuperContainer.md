@@ -1,6 +1,8 @@
 # 作用
 **SuperContainer**内部承载了渲染视图**Render**、所有的**Receiver**组件**ReceiverGroup**、以及所有的事件生产者**EventProducer**组件**ProducerGroup**、以及**事件的分发（包含播放事件、错误事件、组件事件、Touch事件）**的分发等。
 
+**BaseVideoView**以及**RelationAssist**均有方法**getSuperContainer()**，能获取到**SuperContainer**的对象引用，如有需要可对其进行相关设置。
+
 # 方法释义
 ```java
 ------------------------------------------------------------

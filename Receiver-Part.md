@@ -1,5 +1,4 @@
-# BaseReceiver
-接收者基类，如果您需要一个非视图的组件，可继承自BaseReceiver。
+<img src="https://github.com/jiajunhui/PlayerBase/raw/master/screenshot/receiver_cover_life_cycle.jpg">
 
 ## 方法释义
 ```java

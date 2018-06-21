@@ -34,7 +34,7 @@
 [Gesture Event](https://github.com/jiajunhui/PlayerBase/wiki/Gesture-Event)
 
 
-#### 事件生产者（比如有电池电量显示或弹幕需求的）请参阅
+#### 事件生产者（比如有电池电量显示或其他外部事件的）请参阅
 [Event Producer](https://github.com/jiajunhui/PlayerBase/wiki/Event-Producer)
 
 

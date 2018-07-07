@@ -2,6 +2,9 @@
 
 持续更新中……
 
+#### FAQ
+[使用技巧以及一些可能遇到的问题](https://github.com/jiajunhui/PlayerBase/wiki/Configuration)
+
 #### 框架配置请参阅
 [Configuration](https://github.com/jiajunhui/PlayerBase/wiki/Configuration)
 

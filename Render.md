@@ -24,6 +24,29 @@ Render即渲染视图，框架内包含**RenderTextureView**（TextureView的包
 
 Surface不在View hierachy中，它的显示也不受View的属性控制，所以不能进行平移，缩放等变换
 
+### 画面填充模式AspectRatio
 
+* AspectRatio_16_9（可能变形，可能黑边）
 
+画面以16:9的比例呈现，屏幕比例与视频比例不一致时画面会变形。
+
+* AspectRatio_4_3（可能变形，可能黑边）
+
+画面以4:3的比例呈现，屏幕比例与视频比例不一致时画面会变形。
+
+* AspectRatio_MATCH_PARENT（可能变形）
+
+画面拉伸铺满视图，屏幕比例与视频比例不一致时画面会变形。
+
+* AspectRatio_FILL_PARENT（部分画面可能不可见）
+
+画面缩放铺满视图，屏幕比例与视频比例不一致时画面等比缩放填充，会造成边缘部分看不到。
+
+* AspectRatio_FIT_PARENT（可能黑边）
+
+画面等比缩放契合视图。
+
+* AspectRatio_ORIGIN（可能黑边）
+
+画面以原画呈现，视频分辨率高于屏幕时以屏幕为准，低于屏幕时以视频尺寸为准。
 

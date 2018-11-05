@@ -9,6 +9,13 @@ public class App extends Application {
         PlayerConfig.setUseDefaultNetworkEventProducer(true);
         //初始化库
         PlayerLibrary.init(this);
+
+        //------------------------------------
+        //如果引入了 implementation 'cn.jiajunhui:ijkplayer:xxx'
+        IjkPlayer.init(this);//默认解码器设置为IjkPlayer
+
+        //如果引入了 implementation 'cn.jiajunhui:exoplayer:xxx'
+        ExoMediaPlayer.init(this);//默认解码器设置为ExoPlayer
     }
 }
 ```
@@ -16,9 +23,9 @@ public class App extends Application {
 # 解码器的引入配置
 ```java
 //设置默认解码器
-int defaultPlanId = 1;
-PlayerConfig.addDecoderPlan(new DecoderPlan(defaultPlanId, IjkPlayer.class.getName(), "IjkPlayer"));
-PlayerConfig.setDefaultPlanId(defaultPlanId);
+int planId = 1;
+PlayerConfig.addDecoderPlan(new DecoderPlan(planId, XXXPlayer.class.getName(), "XXXPlayer"));
+PlayerConfig.setDefaultPlanId(planId);
 ```
 
 

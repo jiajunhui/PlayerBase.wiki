@@ -12,6 +12,8 @@
 #### 调试日志请参阅
 [Debug Log](https://github.com/jiajunhui/PlayerBase/wiki/Debug-Log)
 
+#### 数据源DataSource的使用
+[DataSource](https://github.com/jiajunhui/PlayerBase/wiki/DataSource)
 
 #### BaseVideoView的使用请参阅
 [BaseVideoView](https://github.com/jiajunhui/PlayerBase/wiki/BaseVideoView)

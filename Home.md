@@ -54,3 +54,7 @@
 #### Window播放请参阅
 [Window Play](https://github.com/jiajunhui/PlayerBase/wiki/Window-Play)
 
+
+#### 播放记录支持
+[PlayRecord](https://github.com/jiajunhui/PlayerBase/wiki/PlayRecord)
+

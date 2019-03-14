@@ -35,4 +35,11 @@ public class MonitorDataProvider extends BaseDataProvider {
 }
 ```
 
+使用DataProvider
+```java
+mVideoView.setDataProvider(new MonitorDataProvider());
+mVideoView.setDataSource(mDataSource);
+mVideoView.start();
+```
+
 **注意：**  数据提供者必须要设置在启动播放前。

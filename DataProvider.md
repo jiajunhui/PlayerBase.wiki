@@ -10,7 +10,7 @@ public class MonitorDataProvider extends BaseDataProvider {
     public MonitorDataProvider(){
         //...
     }
-    private Handler mHandler = new Handler(Looper.getMainLooper());
+    
     @Override
     public void handleSourceData(DataSource sourceData) {
         this.mDataSource = sourceData;

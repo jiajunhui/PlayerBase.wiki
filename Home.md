@@ -2,7 +2,7 @@
 
 持续更新中……
 
-####项目介绍
+#### 项目介绍
 [概况及特性](https://github.com/jiajunhui/PlayerBase/wiki/Related-introduction)
 
 #### FAQ

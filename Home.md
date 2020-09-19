@@ -5,6 +5,9 @@
 #### 项目介绍
 [概况及特性](https://github.com/jiajunhui/PlayerBase/wiki/Related-introduction)
 
+#### 基本组件使用
+[基本组件使用](https://github.com/jiajunhui/PlayerBase/wiki/Simple-usage)
+
 #### FAQ
 [使用技巧以及一些可能遇到的问题](https://github.com/jiajunhui/PlayerBase/wiki/FAQ)
 

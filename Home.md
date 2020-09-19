@@ -8,6 +8,9 @@
 #### 基本组件使用
 [基本组件使用](https://github.com/jiajunhui/PlayerBase/wiki/Simple-usage)
 
+#### 架构设计
+[框架设计说明](https://github.com/jiajunhui/PlayerBase/wiki/Project-Design)
+
 #### FAQ
 [使用技巧以及一些可能遇到的问题](https://github.com/jiajunhui/PlayerBase/wiki/FAQ)
 

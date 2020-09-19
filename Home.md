@@ -2,6 +2,9 @@
 
 持续更新中……
 
+####项目介绍
+[概况及特性](https://github.com/jiajunhui/PlayerBase/wiki/Related-introduction)
+
 #### FAQ
 [使用技巧以及一些可能遇到的问题](https://github.com/jiajunhui/PlayerBase/wiki/FAQ)
 
